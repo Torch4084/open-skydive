@@ -959,7 +959,7 @@ export async function runBenchmarkSuite({
         return {
           status: 'passed',
           source: 'controlled_fixture',
-          detail: zhTrial
+          detail: zhTrial?.available
             ? `Local grammar scroll dy=${plan[0].dy}; local Zipformer recognized "${zhTrial.recognized}" (${zhTrial.postFeedToProposalMs} ms).`
             : `Local grammar scroll dy=${plan[0].dy}.`,
         }
@@ -985,7 +985,7 @@ export async function runBenchmarkSuite({
         return {
           status: 'passed',
           source: 'controlled_fixture',
-          detail: enTrial
+          detail: enTrial?.available
             ? `Local grammar scroll dy=${plan[0].dy}; local Zipformer recognized "${enTrial.recognized}" (${enTrial.postFeedToProposalMs} ms).`
             : `Local grammar scroll dy=${plan[0].dy}.`,
         }

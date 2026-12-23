@@ -118,6 +118,7 @@ test('runBenchmarkSuite produces complete 30-task schema with strict provenance 
   assert.match(md, /Post-cancel actions \(target 0\)/)
   assert.match(md, /## Speech trials/)
   assert.match(md, /unavailable: Skipped via --skip-speech flag\./)
+  assert.doesNotMatch(md, /Zipformer recognized/)
 })
 
 test('pointer benchmark rejects a missing or duplicated click even when the cursor returns', async (t) => {
